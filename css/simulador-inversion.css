@@ -1,0 +1,266 @@
+#simulador-inversion {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #F9B433;
+  border-radius: 100px;
+  box-shadow: 0 8px 32px rgba(255,179,0,0.18);
+  padding: 30px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  position: relative;
+  height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.simulador-titulo {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #F9B433;
+  border-radius: 50px;
+  padding: 12px 18px;
+  color: #181F39;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(255,179,0,0.10);
+}
+
+.simulador-form {
+  width: 100%;
+  padding-top: 40px;
+  padding-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-sizing: border-box;
+}
+
+.simulador-row {
+  display: flex;
+  gap: 18px;
+  width: 100%;
+}
+
+.simulador-row-3 > div,
+.simulador-row-2 > div {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.simulador-input, .simulador-select {
+  width: 100%;
+  border-radius: 50px !important;
+  border: 1.5px solid #ffe082;
+  font-size: 1.13rem;
+  background: #fff;
+  color: #181F39;
+  font-weight: 500;
+  box-sizing: border-box;
+  transition: border 0.2s;
+  margin-bottom: 0;
+  padding: 10px 16px;
+}
+
+.simulador-input:focus, .simulador-select:focus {
+  outline: none;
+  border-color: #ffb300;
+}
+
+.simulador-input[readonly] {
+  color: #181F39;
+}
+
+.simulador-select option {
+  color: #181F39;
+}
+
+.simulador-input::placeholder, .simulador-select::placeholder {
+  color: #181F39;
+  opacity: 1;
+}
+
+/* Botón cotizar centrado y separado */
+.simulador-row:last-child {
+  justify-content: center;
+  margin-top: -30px !important;
+}
+
+.simulador-btn {
+  width: 240px !important;
+  max-width: 100%;
+  padding: 1rem 1rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px;
+  background: #181F39 !important;
+  color: #fff !important;
+  border: none;
+  border-radius: 50px !important;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(255,179,0,0.10);
+  transition: background 0.2s;
+  z-index: 2;
+}
+
+.simulador-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.simulador-note {
+  font-size: 0.65rem;
+  color: #181F39;
+  margin-top: 6px;
+  text-align: left;
+  margin-left: 12px;
+}
+
+/* Nota para (+ Amoblamiento) */
+.valor-amoblamiento {
+  font-size: 0.65rem;
+  color: #181F39;
+  margin-top: 4px;
+  margin-left: 12px;
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  #simulador-inversion {
+    max-width: 99vw;
+    border-radius: 40px;
+    height: 350px;
+  }
+  .simulador-form {
+    padding: 60px 10vw 80px 10vw;
+  }
+
+  .simulador-row:last-child {
+    justify-content: center;
+  }
+
+  input[type=date], input[type=email], input[type=number], input[type=password], 
+  input[type=search], input[type=tel], input[type=text], input[type=url], 
+  select, textarea {
+    width: 310px !important;
+    margin: 0 auto !important; /* 👈 centrado */
+    display: block;
+  }
+
+  .simulador-input, .simulador-select {
+    width: 310px !important;
+    margin: 0 auto !important; /* 👈 centrado */
+    display: block;
+  }
+
+  .simulador-row:last-child {
+    justify-content: center;
+    margin-top: 10px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  #simulador-inversion {
+    max-width: 99vw;
+    border-radius: 40px;
+    height: 600px;
+  }
+  
+  .simulador-form {
+    padding: 60px 2vw 80px 2vw;
+  }
+  .simulador-row {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  .simulador-titulo {
+    font-size: 1.2rem;
+    padding: 8px 12px;
+  }
+
+  .simulador-form-actions {
+    margin-top: 12px;
+    text-align: center;
+  }
+
+  .simulador-row:last-child {
+    justify-content: center;
+  }
+
+  input[type=date], input[type=email], input[type=number], input[type=password], 
+  input[type=search], input[type=tel], input[type=text], input[type=url], 
+  select, textarea {
+    width: 310px !important;
+    margin: 0 auto !important; /* 👈 centrado */
+    display: block;
+  }
+
+  .simulador-input, .simulador-select {
+    width: 310px !important;
+    margin: 0 auto !important; /* 👈 centrado */
+    display: block;
+  }
+
+  .simulador-row:last-child {
+    justify-content: center;
+    margin-top: 10px !important;
+  }
+}
+
+/* Floating Label */
+
+.simulador-input-wrapper {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.simulador-input-wrapper label {
+  position: absolute;
+  top: 25%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #181F39;
+  pointer-events: none;
+  transition: all 0.2s ease;
+  padding: 0 4px;
+  font-size: 1rem;
+  z-index: 1;
+}
+
+.simulador-input-wrapper input:focus + label,
+.simulador-input-wrapper input:not(:placeholder-shown) + label,
+.simulador-input-wrapper select:focus + label,
+.simulador-input-wrapper select:not([value=""]) + label {
+  top: -10px;
+  left: 10px;
+  font-size: 0.8rem;
+  color: #181F39;
+  background: #F9B433;
+}
+
+/* Ocultar placeholder para evitar texto duplicado */
+.simulador-input-wrapper input::placeholder,
+.simulador-input-wrapper select::placeholder {
+  color: transparent;
+  transition: color 0.2s ease;
+}
+
+.simulador-input-wrapper input:focus::placeholder,
+.simulador-input-wrapper select:focus::placeholder {
+  color: #181F39;
+}
+
+.simulador-politica {
+  font-size: 0.65rem;
+  color: #181F39;
+  margin-top: 6px;
+  margin-left: 12px;
+  text-align: left;
+  font-style: italic;
+}
+
