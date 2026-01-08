@@ -3,7 +3,7 @@
 Plugin Name: Simulador de Inversión Arpis
 Description: Simulador de inversión con diseño personalizado.
 Version: 3.1
-Author: Webbo Marketing
+Author: JeroDev
 */
 
 if ( ! defined( 'ABSPATH' ) ) exit;
@@ -42,4 +42,5 @@ function simulador_inversion_shortcode() {
     <?php
     return ob_get_clean();
 }
+
 add_shortcode('simulador_inversion', 'simulador_inversion_shortcode');
